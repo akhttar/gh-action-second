@@ -1,7 +1,7 @@
 name: Output Project
 on: workflow_dispatch
 jobs:
-  info:
+  information:
     runs-on: ubuntu-latest
     steps:
       - name: output git context
